@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio</title>
+
+
+    <link rel="stylesheet" href="First Website.css">
+
+
+</head>
+
+<body>
+
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+                <img src="Ekran_görüntüsü_2026-07-07_204722-removebg-preview.svg" alt="Logo">
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#">Anasayfa</a></li>
+                <li><a href="#">Projeler</a></li>
+                <li><a href="#">İletişim</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+
+            <h1>Kendi Geleceğini İnşa Eden Bir Geliştirici</h1>
+            <p>Selamlar, ben kendi vizyonunu geliştiren bir geliştiriciyim. Kendi projelerimi geliştirerek senior
+                devoloper olma yolunda ilerliyorum. Yaptığım projeleri ve öğrenme sürecimi görmek için aşağı kaydırın.</p>
+        </div>
+    </section>
+
+    <section class="main-content">
+        <div class="content-container">
+            <div class="intro-text">
+                <h2>Geleceğin Yollarını Klavye İle İnşa Etmek</h2>
+                <p>
+                    Yaşadığım ülkenin beraberinde getirdiği tek tip kalıpların dışına çıkarak, front-end dünyasında
+                    kendi gösterdiğim çabalarımla ve hür irademle yol alıyorum.
+                    Sadece kod yazmakla kalmayıp klavyemin her tıkırtısını, ekran başında geçirdiğim her bir saati bir
+                    vizyona dönüştürüyorum. Gelişimi bir maraton olarak görüyor,
+                    her gün kendimi web geliştiricisi olarak daha iyi bir yazılımcı haline getiriyorum.
+                </p>
+            </div>
+
+            <div class="tech-section">
+                <h3>Öğrendiğim/Öğreniyor Olduğum Yazılım Dilleri</h3>
+                <div class="tech-grid">
+
+                    <div class="tech-card">
+                        <h4>HTML5 & CSS3</h4>
+                        <p>Bir web sitenin iskeleti olan HTML ve siteye renk katması için kullanılan CSS ile modern,
+                            mobil cihazlarla uyumlu arayüz ve sayfa düzeni lojistiği.</p>
+                    </div>
+
+                    <div class="tech-card">
+                        <h4>JavaScript</h4>
+                        <p>Siteyi canlandırmak amacıyla kullanılan dinamik yapılar, DOM Manipülasyonu ve web sitelerini
+                            ayağa kaldıran algoritmalar</p>
+                    </div>
+
+                    <div class="tech-card learning">
+                        <h4>React</h4>
+                        <p>Büyük ve modern web uygulamaları için bir sonraki hedefim, hazırlıklar sürüyor.</p>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="container-box">
+            <div class="container">
+                <h2>İletişime Geçin</h2>
+                <p>Projeleriniz, iş birliği veya sadece iletişime geçmek için mesaj bırakabilirsiniz.</p>
+
+                <form id="contact-form" class="contact-form" novalidate>
+                    <div class="form-group">
+                        <label for="name">Adınız Soyadınız</label>
+                        <input type="text" id="name" name="name" required>
+                        <small class="error-message" id="email-error"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">E-posta Adresi</label>
+                        <input type="email" id="email" name="email" placeholder="example@email.com" required>
+                        <small class="error-message" id="email-error"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Mesajınız</label>
+                        <textarea name="message" id="message" rows="5"
+                            placeholder="Mesajınızı buraya yazınız..."></textarea>
+                        <small class="error-message" id="message-error"></small>
+                    </div>
+
+                    <button type="submit" id="submit-btn" class="btn-primary">Gönder</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <script src="First Website.js" defer></script>
+</body>
+
+</html>
