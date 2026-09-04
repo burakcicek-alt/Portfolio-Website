@@ -191,6 +191,67 @@ body {
     border: 4px solid #d83908;
 }
 
+.filter-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.filter-btn {
+    padding: 8px 18px;
+    border: 2px solid #272727;
+    background: transparent;
+    color: #272727;
+    border-radius: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.filter-btn.active, .filter-btn:hover {
+    background: #272727;
+    color: #fff;
+}
+
+.project-card {
+    background: #fff;
+    margin-bottom: 20px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.project-card.hide {
+    display: none;
+}
+
+.project-tag {
+    align-self: flex-start;
+    font-size: 0.75rem;
+    font-weight: 700;
+    background: #eef2ff;
+    color: #4f46e5;
+    border-radius: 12px;
+    margin-bottom: 12px;
+}
+
+.project-link {
+    margin-top: 15px;
+    text-decoration: none;
+    color: #272727;
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+
+.project-link:hover {
+    text-decoration: underline;
+}
+
 .container-box{
     display: flex;
     max-width: 600px;
