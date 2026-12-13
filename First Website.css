@@ -214,6 +214,11 @@ body {
     color: #fff;
 }
 
+.project-card-container{
+    width: 70%;
+    margin-left: 270px;
+}
+
 .project-card {
     background: #fff;
     margin-bottom: 20px;
